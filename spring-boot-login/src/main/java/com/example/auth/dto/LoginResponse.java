@@ -1,0 +1,16 @@
+package com.example.auth.dto;
+
+public class LoginResponse {
+    private String accessToken;
+    private String tipo = "Bearer";
+    private long expiresIn;
+
+    public LoginResponse(String accessToken, long expiresIn) {
+        this.accessToken = accessToken;
+        this.expiresIn = expiresIn;
+    }
+
+    public String getAccessToken() { return accessToken; }
+    public String getTipo() { return tipo; }
+    public long getExpiresIn() { return expiresIn; }
+}
